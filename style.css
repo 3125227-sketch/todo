@@ -5,7 +5,7 @@ button,input { font:inherit; } button { cursor:pointer; }
 .app-shell { width:min(100% - 32px,700px); margin:0 auto; padding:72px 0 36px; }
 .hero { display:flex; justify-content:space-between; align-items:center; gap:24px; margin:0 8px 42px; }
 .eyebrow { color:var(--lavender); font-size:.73rem; font-weight:700; letter-spacing:.14em; margin:0 0 10px; }
-h1 { font-size:clamp(2rem,6vw,3.25rem); letter-spacing:-.065em; line-height:1; margin:0; font-weight:700; }
+.title-row { display:flex; align-items:center; gap:12px; flex-wrap:wrap; } h1 { font-size:clamp(2rem,6vw,3.25rem); letter-spacing:-.065em; line-height:1; margin:0; font-weight:700; }.version-badge { display:inline-flex; align-items:center; border:1px solid #e3e0fa; border-radius:99px; padding:5px 9px; background:#f1efff; color:#7063d5; font-size:.68rem; font-weight:700; letter-spacing:.03em; }
 .subtitle { margin:13px 0 0; color:var(--muted); font-size:.95rem; }
 .progress-ring { --progress:0deg; width:76px; aspect-ratio:1; flex:none; border-radius:50%; display:grid; place-items:center; background:conic-gradient(var(--lavender) var(--progress),#e5e4ee 0); position:relative; font-weight:700; font-size:.9rem; }
 .progress-ring::before { content:""; position:absolute; inset:7px; border-radius:inherit; background:#f8f8fb; }.progress-ring span { z-index:1; }
